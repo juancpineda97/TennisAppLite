@@ -1,0 +1,30 @@
+/*** ARCHIVO CON ESTILOS DE LA PÁGINA MIS RESERVAS ***/
+/*
+.mis-reservas #boton-reservar {
+	margin: 26px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    border-radius: 2rem;
+    height: 50px;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    padding: 0px 20px;
+}
+
+@media (max-width: 576px) {
+	.mis-reservas #boton-reservar {
+		margin: 17px;
+		position: fixed;
+		bottom: 0;
+		left: 0;
+		border-radius: 2rem;
+		height: 45px;
+		display: flex;
+		align-content: center;
+		flex-wrap: wrap;
+		padding: 0px 20px;
+	}
+}
+*/

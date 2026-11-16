@@ -1,0 +1,31 @@
+/*** ARCHIVO CON ESTILOS DEL RESULTADO DE BUSQUEDA DE RESERVA ***/
+
+@media screen and (min-width: 768px) {
+	.formulario-busqueda-reservas {
+		max-width: 500px;
+	}
+}
+
+.resultados-busqueda-reservas .accordion-button {
+	background-color: transparent;
+	color: var(--color-2);
+	box-shadow: none;
+}
+
+.resultados-busqueda-reservas .accordion-button:focus {
+	box-shadow: none;
+}
+
+.resultados-busqueda-reservas .accordion-button:not(.collapsed) {
+	color: var(--color-2);
+}
+
+.resultados-busqueda-reservas .accordion-item {
+	background-color: var(--color-1);
+	border-radius: var(--radio-border);
+	border: 1px solid var(--color-bordes-1)!important;
+}
+
+.resultados-busqueda-reservas .accordion > .accordion-item:last-child {
+	margin-bottom: 0px!important;	
+}

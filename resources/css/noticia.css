@@ -1,0 +1,6 @@
+/*** ARCHIVO CON ESTILOS DE UNA NOTICIA ***/
+
+.noticia .imagen-noticia {
+	top: 20px;
+	border-radius: var(--radio-border);
+}

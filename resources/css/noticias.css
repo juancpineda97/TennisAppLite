@@ -1,0 +1,17 @@
+/*** ARCHIVO CON ESTILOS LA PÁGINA DE NOTICIAS ***/
+
+.noticias .noticia img {
+	object-fit: cover;
+    aspect-ratio: 15 / 10;
+    border-radius: var(--radio-border) var(--radio-border) 0 0;
+}
+
+.noticias .noticia .card-body {
+	gap: 20px;
+}
+
+@media (max-width: 576px) {
+	.menu-navegacion #menu-content {
+		width: calc(100% - 94px);
+	}
+}
